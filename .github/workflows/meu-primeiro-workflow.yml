@@ -13,4 +13,4 @@ jobs:
         run: cat /etc/os-release
 
       - name: Exibir mensagem
-        run: echo ""Curso de github actions na Linuxtips".
+        run: echo "Curso de github actions na Linuxtips".
