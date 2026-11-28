@@ -1,0 +1,16 @@
+name: Primeiro workflow linuxtips
+
+on:
+  push:
+    branches:
+    - main
+
+jobs:
+  giropops:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confere versao do ubuntu
+        run: cat /etc/os-release
+
+      - name: Exibir mensagem
+        run: echo ""Curso de github actions na Linuxtips".
