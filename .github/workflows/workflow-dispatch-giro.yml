@@ -1,0 +1,14 @@
+name: Primeiro workflow linuxtips
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+    - main
+
+jobs:
+  giropops:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lista processos
+        run: ps -ef
